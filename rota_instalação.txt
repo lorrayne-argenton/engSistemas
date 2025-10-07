@@ -1,0 +1,13 @@
+cd engSistemas
+
+
+inicializa o projeto node
+
+npm init -y
+
+
+atualiza o github 
+
+git add
+git commit -m "Iniciando projeto actions"
+git push 
