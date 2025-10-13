@@ -23,3 +23,14 @@ jobs:
         run: ls -la
       - name: Obtem codigo do projeto do repositorio
         uses: actions/chekout@v3 
+      - name: Mostrar a estrutura de diretorio atualizada
+        run: |
+          echo "Estrutura do repositorio : "
+          ls -la
+          echo "exempo de listar um diretorio "
+          ls -ls api || echo "Não existe o diretorio"
+      - name: Gera saida do github context sem execucao direta
+        run: |
+          echo 'Github Context:'>  github_context.txt
+          echo '${{ toJSON(github) }}' .. github_context.txt
+          cat github_context.txt
